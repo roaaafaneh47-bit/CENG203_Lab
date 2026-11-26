@@ -6,12 +6,14 @@ int main() {
     int choice;
     cout << " 4. Week 4" << endl;
     cout << " 6. Week 6 - Trees and BSTs" << endl;
+    cout << " 7. Week 7 - Heaps and priority queues" << endl;
 
     cin >> choice;
 
     switch (choice) {
     case 4: runWeek04(); break;
     case 6: runWeek06(); break;
+    case 7: runWeek07(); break;
     default: cout << "Invalid choice" << endl;
     }
 
