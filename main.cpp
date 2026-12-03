@@ -7,6 +7,7 @@ int main() {
     cout << " 4. Week 4" << endl;
     cout << " 6. Week 6 - Trees and BSTs" << endl;
     cout << " 7. Week 7 - Heaps and priority queues" << endl;
+    cout << " 8. Week 8 - Hashing and hash tables" << endl;
 
     cin >> choice;
 
@@ -14,6 +15,7 @@ int main() {
     case 4: runWeek04(); break;
     case 6: runWeek06(); break;
     case 7: runWeek07(); break;
+    case 8: runWeek08(); break;
     default: cout << "Invalid choice" << endl;
     }
 
